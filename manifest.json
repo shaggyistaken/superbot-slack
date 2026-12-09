@@ -1,0 +1,40 @@
+{
+  "display_information": {
+    "name": "SuperBot",
+    "description": "24/7 AI customer-support alerts, lead notifications, and live workspace status right inside Slack.",
+    "background_color": "#11110D",
+    "long_description": "SuperBot is an AI customer-support and lead-capture agent trained on your website, help center, and store policies. Connect SuperBot to Slack to stream real-time lead captures and human handoff escalations into your team channel, and run /superbot status anytime to check your live AI agent activity and jump straight into your workspace inbox."
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "SuperBot",
+      "always_online": true
+    },
+    "slash_commands": [
+      {
+        "command": "/superbot",
+        "url": "https://superbotapp.ai/api/integrations/slack/commands",
+        "description": "Check SuperBot AI agent status or view command help",
+        "usage_hint": "status | help",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "redirect_urls": [
+      "https://superbotapp.ai/api/integrations/slack/callback"
+    ],
+    "scopes": {
+      "bot": [
+        "chat:write",
+        "commands",
+        "incoming-webhook"
+      ]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}
